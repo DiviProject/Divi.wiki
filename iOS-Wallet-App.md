@@ -121,10 +121,3 @@ The size of the QR code is especially important. It needs to be big enough so it
 # Settings
 The security settings screen is important. User should see that there are more options to secure his wallet if he didn't enable them all. That's why he would also get a notification informing him to secure his wallet better after receiving his first payment nudging him into securing his funds so he won't have to have a horrible experience of losing them.
 
-## Questions
-Below is a list of questions to be addressed as a result of this requirements document:
-
-* Do we have any legal requirments around onboarding?	
-* What currencies are we supporting?	
-* What languages are we supporting?	
-* What is the oldest Android release we are supporting?	
