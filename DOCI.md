@@ -1,7 +1,7 @@
 # Goals
 * Make mainnet masternode setup a one click process
 * Simplifies masternode creation for non-technical users
-* Eliminating user confusion and frustration.
+* Eliminating user confusion and frustration
 * Runs on the user's local machine
 
 # Feature/Epic Overview
