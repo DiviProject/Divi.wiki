@@ -13,7 +13,7 @@ Divi Project has a vision of making cryptocurrency accessible to the masses. Thi
 # Assumptions
 * This will run on windows, linux and mac
 * Hard drive space and network connectivity could present potential limitations for the user, making the MOCCI (Masternode one-click cloud install) a viable secondary option.
-* Minimum RAM is 1GB, minimum HD space is 4GB.
+* 4GB available HDD / 512MB RAM
 
 # Requirements
 * Check hard drive space - Script checks for sufficient hard drive space before installation and prevents install if its not sufficient, showing the user how much extra space is required.	
