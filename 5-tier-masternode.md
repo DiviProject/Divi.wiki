@@ -1,7 +1,7 @@
 # Goals
 Develop incentivized proof of stake (PoS) nodes that reward the user based on level of collateral staked
 * Copper: Requires 1,000 DIVI to be staked, offers the baseline staking reward
-* Silver: Requires 3,0000 DIVI to be staked, offers a 5% higher rate of return than Copper, and increases the likelihood of solving a block by 5x.
+* Silver: Requires 3,000 DIVI to be staked, offers a 5% higher rate of return than Copper, and increases the likelihood of solving a block by 5x.
 * Gold: Requires 10,000 DIVI to be staked, offers a 10% higher rate of return than Copper and increases the likelihood of solving a block by 10x.
 * Platinum: Requires 30,000 DIVI to be staked, offers a 15% higher rate of return than Copper and increases the likelihood of solving a block by 15x.
 * Diamond: Requires 100,000 DIVI to be staked, offers a 20% higher rate of return than Copper and increases the likelihood of solving a block by 20x.
